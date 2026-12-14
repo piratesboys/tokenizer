@@ -2,6 +2,14 @@
 
 Go to the file by clicking [here](https://github.com/piratesboys/tokenizer/blob/main/src/tokenizer.py)
 
+name the file **tokenizer**.
+
+in your training file, import the tokenizer:
+
+```python
+import tokenizer
+```
+
 In your AI training file, create a dictionary like this:
 ```python
 dataset = [
