@@ -178,7 +178,13 @@ class Tokenizer:
 
         return result.decode("utf-8", errors="replace")
 
-    def save(self, path="pirates_tokenizer.json"):
+    def tokenize(self, text):
+        import re
+
+        pattern = r"\w+|[^\w\s]"
+        return re.findall(pattern, text, flags=re.UNICODE)
+
+    def save(self, path="tokenizer.json"):
         data = {
             "version": 1,
             "vocab": {
